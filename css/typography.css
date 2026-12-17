@@ -14,6 +14,27 @@
   font-display: swap;
 }
 
+/* Variable fonts from https://github.com/google/fonts/tree/main/ofl/dmsans */
+@font-face {
+  font-family: "DM Sans";
+  src: url("../fonts/dm-sans-regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("../fonts/dm-sans-italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
 body {
+  font-family: "DM Sans", Arial, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
   font-family: "Playfair Display", Georgia, serif;
 }
